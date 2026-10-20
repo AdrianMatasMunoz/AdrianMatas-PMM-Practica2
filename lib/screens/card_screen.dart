@@ -6,16 +6,25 @@ class CardScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Targetes (Cards)")),
+      appBar: AppBar(title: const Text("Cards")),
       body: ListView(
         padding: const EdgeInsets.all(16),
-        children: [
-          _cardTipus1(),
-          const SizedBox(height: 16),
-          _cardTipus2()
-        ],
+        children: _generarBody(100),
       ),
     );
+  }
+
+  List<Widget> _generarBody(int repeticions) {
+    List<Widget> res = [];
+    for(int i = 0; i < repeticions; i++) {
+      res.addAll([
+        _cardTipus1(),
+        const SizedBox(height: 16),
+        _cardTipus2(),
+        const SizedBox(height: 16),
+      ]);
+    }
+    return res;
   }
 
   Widget _cardTipus1() {
