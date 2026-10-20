@@ -15,6 +15,7 @@ class MyApp extends StatelessWidget {
       title: 'Components M3',
       initialRoute: AppRoutes.initialRoute,
       onGenerateRoute: AppRoutes.onGenerateRoute,
+      routes: AppRoutes.getRoutes(),
       theme: ThemeData(
         useMaterial3: true,
         colorSchemeSeed: Colors.deepPurple

@@ -1,5 +1,5 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import '../screens/screens.dart';
 
 class AppRoutes {
   static const initialRoute = '/';
@@ -8,12 +8,12 @@ class AppRoutes {
     return {
       '/': (BuildContext context) => const HomeScreen(),
       'alert': (BuildContext context) => const AlertScreen(),
-      'avatar': (BuildContext context) => const AvatarScreen(),
+      //'avatar': (BuildContext context) => const AvatarScreen(),
       'card': (BuildContext context) => const CardScreen(),
-      'animatedContainer': (BuildContext context) => const AnimatedContainerScreen(),
-      'inputs': (BuildContext context) => const InputsScreen(),
-      'slider': (BuildContext context) => const SliderScreen(),
-      'list': (BuildContext context) => const ListViewScreen()
+      //'animatedContainer': (BuildContext context) => const AnimatedContainerScreen(),
+      //'inputs': (BuildContext context) => const InputsScreen(),
+      //'slider': (BuildContext context) => const SliderScreen(),
+      //'list': (BuildContext context) => const ListViewScreen()
     };
   }
 
