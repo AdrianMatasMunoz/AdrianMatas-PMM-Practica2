@@ -11,7 +11,7 @@ class AppRoutes {
       'avatar': (BuildContext context) => const AvatarScreen(),
       'card': (BuildContext context) => const CardScreen(),
       'animatedContainer': (BuildContext context) => const AnimatedContainerScreen(),
-      //'inputs': (BuildContext context) => const InputsScreen(),
+      'inputs': (BuildContext context) => const InputsScreen(),
       //'slider': (BuildContext context) => const SliderScreen(),
       //'list': (BuildContext context) => const ListViewScreen()
     };
