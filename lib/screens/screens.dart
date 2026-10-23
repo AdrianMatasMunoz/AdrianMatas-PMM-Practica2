@@ -4,5 +4,5 @@ export 'avatar_screen.dart';
 export 'card_screen.dart';
 export 'home_screen.dart';
 export 'inputs_screen.dart';
-export 'listview_screen.dart';
+export 'llista_screen.dart';
 export 'slider_screen.dart';

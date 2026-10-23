@@ -13,7 +13,7 @@ class AppRoutes {
       'animatedContainer': (BuildContext context) => const AnimatedContainerScreen(),
       'inputs': (BuildContext context) => const InputsScreen(),
       'slider': (BuildContext context) => const SliderScreen(),
-      //'list': (BuildContext context) => const ListViewScreen()
+      'list': (BuildContext context) => const LlistaScreen()
     };
   }
 
